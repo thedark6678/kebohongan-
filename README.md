@@ -1,0 +1,2 @@
+# kebohongan-
+kebodohan 
